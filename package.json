@@ -40,6 +40,18 @@
   ],
   "author": "Cyril Delage",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/acencyril/tool-guard-node.git"
+  },
+  "homepage": "https://github.com/acencyril/tool-guard-node#readme",
+  "bugs": {
+    "url": "https://github.com/acencyril/tool-guard-node/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
   "devDependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "@openai/agents": "^0.22.0",
