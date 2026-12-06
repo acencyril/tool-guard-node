@@ -1,0 +1,10 @@
+{
+  "upstream": {"command": "node", "args": ["fake-mail.js"]},
+  "state_dir": "var/tool-guard",
+  "default": "allow",
+  "trust_on_first_use": true,
+  "tools": {
+    "send_email": {"approval": "no mail leaves before a person reads it"},
+    "delete_*": {"deny": "deleting mail is not allowed; archive it instead"}
+  }
+}

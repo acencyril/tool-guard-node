@@ -177,6 +177,8 @@ An approved call runs in the gateway at its next check (every 2 seconds), and it
 
 The config file is the same as the Python gateway's.
 
+A ready-made example with Claude Code, a mail bot that cannot send on its own: [examples/claude-code](examples/claude-code).
+
 ## What it is not
 
 Tool Guard does not read the conversation and does not judge intent. It checks the actions an agent may take,

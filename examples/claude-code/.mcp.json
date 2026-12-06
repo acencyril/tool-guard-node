@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mail": {
+      "command": "npx",
+      "args": ["-y", "github:acencyril/tool-guard-node", "gateway", "--config", "mail.json"]
+    }
+  }
+}
